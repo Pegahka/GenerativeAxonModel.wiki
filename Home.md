@@ -26,7 +26,7 @@ In particular, this step seeks to minimize the divergence between statistics of 
 
 ### Step 1: Optimization of the model
 
-First, run:
+Here, you run the optimization of the model with:
 
 ```
 compute.m
@@ -42,12 +42,20 @@ For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 flo
 
 ### Step 2: Generating axonal morphologies and plotting
 
-After compute.m has finished successfully, you should run:
+After compute.m has finished successfully, the next step is to sample from the optimized parameters to generate
+axonal morphologies, and plot the results with:
 
 ```
 graphs.m
 ```
-Now, florets are generated, relevant plots are created and the statistics are saved.
+
+You are prompted to set the following parameters:
+
+* The number of solutions to plot - here, you set to generate axonal morphologies from the n best
+paramter-sets optimized by the GA (e.g. 3, to sample from the 3 best solutions)
+* Number of Iterations to build a Confidence Interval (default is 100)
+
+Now, florets are generated, relevant plots are created and the statistics are saved in the **out** folder.
 
 ### Output files and statistics
 
