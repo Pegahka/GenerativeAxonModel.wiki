@@ -61,9 +61,18 @@ You are prompted to set the following parameters:
 paramter-sets optimized by the GA (e.g. 3, to sample from the 3 best solutions)
 * Number of Iterations to build a Confidence Interval (default is 100)
 
-Now, florets are generated, relevant plots are created and the statistics are saved in the **out** folder.
+Now, the same number of florets as selected in the compute.m step are generated, relevant plots are created and the statistics are saved in the **out** folder.
 
 ### Output files and statistics
+
+Each run of the graphs.m files creates a timestamped folder with the name of the selected model in the "out" folder.
+This folder contains the following data:
+
+* Confidence Interval: This folder contains individual floret statistics and segment-length distributions together with the generated confidence interval.
+* Convergence: This folder plots the divergence value over the successive iterations of the Genetic Algorithm.
+* Optimized parameters: This folder contains the parameters optimized with the Genetic Algorithm, and the respective divergence values per Genetic algorithm generation.
+* perfloret: This folder contains the individual floret statistics, such as the asymmetry value calculated per axonal morphology.
+* Segment-length distribution: This folder contains visualizations of the generated segment-length distribution, calculated by taken all generated axonal morphologies into account.
 
 ### Details on Model Parameters
 
