@@ -46,7 +46,7 @@ You are prompted to set the following parameters:
 
 For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 florets.
 
-### Step 2: Generating axonal morphologies and plotting
+### Step 2: Generating axonal morphologies and visualization
 
 After compute.m has finished successfully, the next step is to sample from the optimized parameters to generate
 axonal morphologies, and plot the results with:
