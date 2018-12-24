@@ -1,7 +1,9 @@
 # A Generative Model for Axonal Ramifications - ReadME
 
-This document introduces users to the implementation of a generative model, which
-creates with high accuracy axonal morphologies. The code was in particular developed to match
+This document provides instruction to run a generative axonal model implemented in MATLAB. 
+
+The model creates axonal morphologies based on simple growth steps such as elongation, bifurcation and retraction and
+matches statistics of biological data with high accuracy. The code was in particular developed to match
 a variety of statistics of thalamocortical arborizations in cat layer 4 and 6 of area 17.
 
 The model is described in detail in Fard Kassraian P, Pfeiffer M, Bauer R. A Generative Growth Model for Thalamocortical Axonal Branching in Primary Visual Cortex. bioRxiv. 2018 Jan 1:288522.
@@ -20,9 +22,12 @@ Give examples
 ```
 ### Running the generative model
 
-The model is run in two steps
+The model is run in two steps:
+
 During **Step 1**, the parameters of the model are optimized with a Genetic Algorithm.
-In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data. **Step 2** employs the optimized parameters, and samples from these to generate florets and plot the results and save the relevant statistics.
+In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data. 
+
+**Step 2** employs the optimized parameters, and samples from these to generate florets and plot the results and save the relevant statistics.
 
 ### Step 1: Optimization of the model
 
