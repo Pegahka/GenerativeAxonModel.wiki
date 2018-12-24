@@ -24,7 +24,9 @@ The model is run in two steps
 During **Step 1**, the parameters of the model are optimized with a Genetic Algorithm.
 In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data. **Step 2** employs the optimized parameters, and samples from these to generate florets and plot the results and save the relevant statistics.
 
-### Step 1: Optimization
+### Step 1: Optimization of the model
+
+First, run:
 
 ```
 compute.m
@@ -40,12 +42,12 @@ For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 flo
 
 ### Step 2: Generating axonal morphologies and plotting
 
+After compute.m has finished successfully, you should run:
+
 ```
 graphs.m
 ```
-
-
-
+Now, florets are generated, relevant plots are created and the statistics are saved.
 
 ### Output files and statistics
 
