@@ -8,20 +8,11 @@ a variety of statistics of thalamocortical arborizations in cat layer 4 and 6 of
 
 The model is described in detail in Fard Kassraian P, Pfeiffer M, Bauer R. A Generative Growth Model for Thalamocortical Axonal Branching in Primary Visual Cortex. bioRxiv. 2018 Jan 1:288522.
 
-
-
-## Getting Started
-
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
-
 ### Prerequisites
 
 The code was implemented with MATLAB 2016b, should however be compatible with other versions of MATLAB.
 Version 6.9 of the MATLAB Parallel Computing Toolbox should be installed however to run the following code.
 
-```
-Give examples
-```
 ### Running the generative model
 
 The model is run in two steps:
