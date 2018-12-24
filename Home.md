@@ -55,7 +55,7 @@ paramter-sets optimized by the GA (e.g. 3, to sample from the 3 best solutions)
 
 Now, the same number of florets as selected in the compute.m step are generated, relevant plots are created and the statistics are saved in the **out** folder.
 
-### Output files and statistics
+### Output: Visualizations and parameters
 
 Each run of the graphs.m files creates a timestamped folder with the name of the selected model in the "out" folder.
 This folder contains the following data:
