@@ -22,7 +22,9 @@ Give examples
 
 The model is run in two steps:
 
-1.   First, run compute.m
+```
+compute.m
+```
 
 During this step, the parameters of the model are optimized with a Genetic Algorithm.
 In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data.
@@ -35,7 +37,9 @@ You are prompted to set the following parameters:
 
 For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 florets.
 
-2. Next, run graphs.m
+```
+graphs.m
+```
 
 
 
