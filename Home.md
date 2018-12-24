@@ -69,3 +69,6 @@ This folder contains the following data:
 ### Details on Model Parameters
 
 
+![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
+
+
