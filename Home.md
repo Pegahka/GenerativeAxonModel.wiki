@@ -68,6 +68,17 @@ This folder contains the following data:
 
 ### Details on Model Parameters
 
+As of now, the user can chose from 8 different generative models for the creation of axonal morphologies.
+The models differ in the processes they allow for (e.g. with or without retraction events) and the way the model growth and retraction lengths (sampled from different distributions, and with or without a fixed first length, called an offset). The details are described below.
+
+* Model 1: Gamma_PL_retraction_without_offset 
+* Model 2: Gamma_PL_without_offset_retraction 
+* Model 3: Gamma_offset_retraction 
+* Model 4: Gamma_offset_without_retraction 
+* Model 5: Gamma_retraction_without_offset 
+* Model 6: Gamma_without_offset_retraction 
+* Model 7: Normal_offset_retraction 
+* Model 8: Uniform_offset_retraction 
 
 ![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
 
