@@ -20,14 +20,15 @@ Give examples
 ```
 ### Running the generative model
 
-The model is run in two steps:
+The model is run in two steps
+During **Step 1**, the parameters of the model are optimized with a Genetic Algorithm.
+In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data. **Step 2** employs the optimized parameters, and samples from these to generate florets and plot the results and save the relevant statistics.
+
+### Step 1: Optimization
 
 ```
 compute.m
 ```
-
-During this step, the parameters of the model are optimized with a Genetic Algorithm.
-In particular, this step seeks to minimize the divergence between statistics of the generated axonal morphologies ("florets") and the biological data.
 
 You are prompted to set the following parameters:
 
@@ -36,6 +37,8 @@ You are prompted to set the following parameters:
 * Number of florets to generate (default is 500)
 
 For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 florets.
+
+### Step 2: Generating axonal morphologies and plotting
 
 ```
 graphs.m
