@@ -1,1 +1,1 @@
-Image by F. Zubler, a short tutorial for Cx3D: https://www.ini.uzh.ch/~amw/seco/cx3d/Tutorial.pdf
+Image by F. Zubler, "A short tutorial for Cx3D": https://www.ini.uzh.ch/~amw/seco/cx3d/Tutorial.pdf
