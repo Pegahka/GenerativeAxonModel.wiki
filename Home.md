@@ -64,7 +64,7 @@ This folder contains the following data:
 * Convergence: This folder plots the divergence value over the successive iterations of the Genetic Algorithm.
 * Optimized parameters: This folder contains the parameters optimized with the Genetic Algorithm, and the respective divergence values per Genetic algorithm generation.
 * perfloret: This folder contains the individual floret statistics, such as the asymmetry value calculated per axonal morphology.
-* Segment-length distribution: This folder contains visualizations of the generated segment-length distribution, calculated by taken all generated axonal morphologies into account.
+* Segment-length distribution: This folder contains visualizations of the generated segment-length distribution, calculated by taken all generated axonal morphologies into account. In addition, report.txt contains the optimized parameters for each plot.
 
 ### Details on Model Parameters
 
