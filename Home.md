@@ -81,9 +81,10 @@ As of now, the user can chose from 8 different generative models for the creatio
 
 Here a brief explanation of the components of the different models:
 
-- With or without retraction: The models differ in the processes they allow for (e.g. with or without retraction events) 
-- Gamma versus normal distribution: The way the model growth and retraction lengths (sampled from different distributions, - - With or without an offset: and with or without a fixed first length, called an offset). The details are described below.
-- PL: Growth models with a "primitive length"
+- With or without retraction: Some models do not allow for retraction, the process where an entire segments or parts of it are removed by a randomly sampled length.
+- Gamma versus normal distribution: These are the distribution from which the growth and retraction lengths at each growth or retraction step are sampled.
+- With or without an offset: Models with or without a fixed first length when growth begins. This initial length is called an offset. 
+- PL: Growth models with a "primitive length". Here growth and retraction lengths are not sampled from distributions, but are, similar to Galton-Watson models, a fixed length used for all generated florets.
 
 ![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
 
