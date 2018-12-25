@@ -86,12 +86,9 @@ Here a brief explanation of the components of the different models:
 - With or without an offset: Models with or without a fixed first length when growth begins. This initial length is called an offset. 
 - PL: Growth models with a "primitive length". Here growth and retraction lengths are not sampled from distributions, but are, similar to Galton-Watson models, a fixed length used for all generated florets.
 
-### Setting Model Parameters manually
 
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
+The upper and lower bounds of these models are set in the init.mat files, in the in folder. You can change these bounds if you with to optimize the parameters in a different range. Additionally you can also select which processes to include, for instance by setting the upper and lower bounds of retraction or a primitive length to 0, you have removed these options. 
+
 
 
 ![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
