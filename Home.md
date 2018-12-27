@@ -89,7 +89,7 @@ Here a brief explanation of the components of the different models:
 
 The upper and lower bounds of these models are set in the init.mat files, in the **in** folder. You can change these bounds if you with to optimize the parameters in a different range. Additionally you can also select which processes to include, for instance by setting the upper and lower bounds of retraction or a primitive length to 0, you have removed these options. 
 
-
+Additional conditions can be set for the parameters as e.g. p(bifuraction) + 2*p(growth) < 1 which can prevent infinite growth in the case of a Galton-Watson model (primitive length = 1).
 
 ![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
 
