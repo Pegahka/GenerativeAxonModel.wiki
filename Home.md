@@ -72,7 +72,7 @@ As of now, the user can chose from 8 different generative models for the creatio
 
 * Model 1: Gamma_PL_retraction_without_offset.  
 * Model 2: Gamma_PL_without_offset_without_retraction 
-*** Model 3: Gamma_offset_retraction **
+* **Model 3: Gamma_offset_retraction** 
 * Model 4: Gamma_offset_without_retraction 
 * Model 5: Gamma_retraction_without_offset 
 * Model 6: Gamma_without_offset_without_retraction 
