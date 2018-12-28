@@ -79,6 +79,8 @@ As of now, the user can chose from 8 different generative models for the creatio
 * Model 7: Normal_offset_retraction 
 * Model 8: Uniform_offset_retraction 
 
+Model 3 corresponds to the main model presented in the cited publication.
+
 Here a brief explanation of the components of the different models:
 
 - With or without retraction: Some models do not allow for retraction, the process where an entire segments or parts of it are removed by a randomly sampled length.
