@@ -34,7 +34,8 @@ You are prompted to set the following parameters:
 
 * Select one of the different generator models (default is Number 3, for details see below)
 * Number of Iterations of the Genetic Algorithm (default is 100)
-* Number of florets to generate (default is 500)
+* Number of florets to generate (default is 500). The Genetic Algorithm aims at reducing the divergence between
+the segment-length and length-weighted asymmetry distribution from the biological dataset, and the distributions constructed from this number of generated florets. 
 
 For a quick first run, chose 20 iterations of the Genetic Algorithm, and 100 florets.
 
@@ -89,7 +90,7 @@ Here a brief explanation of the components of the different models:
 - PL: Growth models with a "primitive length". Here growth and retraction lengths are not sampled from distributions, but are, similar to Galton-Watson models, a fixed length used for all generated florets.
 
 
-The upper and lower bounds of these models are set in the init.mat files, in the **in** folder. You can change these bounds if you with to optimize the parameters in a different range. Additionally you can also select which processes to include, for instance by setting the upper and lower bounds of retraction or a primitive length to 0, you have removed these options. 
+The upper and lower bounds of these models are set in the init.mat files, in the **in** folder. You can change these bounds if you wish to optimize the parameters in a different range. Additionally you can also select which processes to include, for instance by setting the upper and lower bounds of retraction or a primitive length to 0, you have removed these options. 
 
 Additional conditions can be set for the parameters as e.g. 2*p(bifuraction) + p(growth) < 1 which can prevent infinite growth in the case of a Galton-Watson model (primitive length = 1).
 
