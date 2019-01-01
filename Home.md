@@ -8,6 +8,8 @@ a variety of statistics of thalamocortical arborizations in cat layer 4 and 6 of
 
 The model is described in detail in Fard Kassraian P, Pfeiffer M, Bauer R. A Generative Growth Model for Thalamocortical Axonal Branching in Primary Visual Cortex. bioRxiv. 2018 Jan 1:288522.
 
+**XML-File with axonal data courtesy of Rodney J. Douglas, K.A.C. Martin and John Anderson, Institute of Neuroinformatics, University and ETH Zurich.**
+
 ### Prerequisites
 
 The code was implemented with MATLAB 2016b, should however be compatible with other versions of MATLAB.
@@ -94,7 +96,7 @@ The upper and lower bounds of these models are set in the init.mat files, in the
 
 Additional conditions can be set for the parameters as e.g. 2*p(bifuraction) + p(growth) < 1 which can prevent infinite growth in the case of a Galton-Watson model (primitive length = 1).
 
-**XML-File with axonal data courtesy of Rodney J. Douglas, K.A.C. Martin and John Anderson, Institute of Neuroinformatics, University and ETH Zurich.**
+
 
 ![](https://github.com/Pegahka/Florets/blob/master/Axon2.png)
 
